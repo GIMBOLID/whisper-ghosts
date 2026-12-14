@@ -1,0 +1,13 @@
+[credit]
+MBC 뉴스 이덕영입니다  # GitHub
+한글자막 by 한효정  # harvest: large-v3-turbo
+자막 제공 및 자막 제공 및 광고를 포함하고 있습니다  # harvest: large-v3-turbo
+
+[outro]
+시청해주셔서 감사합니다  # harvest: large-v3-turbo; GitHub
+다음 영상에서 만나요  # harvest: large-v3-turbo
+다음 시간에 만나요  # harvest: large-v3-turbo
+
+[filler]
+감사합니다  # harvest: large-v3-turbo
+고맙습니다  # harvest: large-v3-turbo

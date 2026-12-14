@@ -1,0 +1,7 @@
+[outro]
+Terima kasih telah menonton  # harvest: large-v3-turbo; GitHub
+selamat menikmati  # harvest: large-v3-turbo
+Sampai jumpa di video selanjutnya  # harvest: large-v3-turbo
+
+[filler]
+Terima kasih  # harvest: large-v3-turbo

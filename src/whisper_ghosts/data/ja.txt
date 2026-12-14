@@ -1,0 +1,8 @@
+[outro]
+ご視聴ありがとうございました  # harvest: large-v3-turbo; GitHub
+チャンネル登録お願いします  # GitHub
+次回予告  # harvest: large-v3-turbo
+次の動画でお会いしましょう  # harvest: large-v3-turbo
+
+[filler]
+はい  # harvest: large-v3-turbo

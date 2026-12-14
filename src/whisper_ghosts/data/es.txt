@@ -1,0 +1,10 @@
+[credit]
+CC por Antarctica Films Argentina  # harvest: large-v3-turbo
+Subtítulos realizados por la comunidad de Amara.org  # GitHub
+
+[outro]
+Gracias por ver el video  # harvest: large-v3-turbo
+¡Suscríbete al canal!  # harvest: large-v3-turbo
+
+[filler]
+Gracias  # harvest: large-v3-turbo

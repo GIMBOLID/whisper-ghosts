@@ -1,0 +1,12 @@
+[credit]
+Sous-titrage ST' 501  # harvest: large-v3-turbo
+Sous-titrage Société Radio-Canada  # harvest: large-v3-turbo
+Sous-titres réalisés par la communauté d'Amara.org  # GitHub
+Sous-titres réalisés para la communauté d'Amara.org  # GitHub
+par SousTitreur.com  # GitHub
+
+[filler]
+Merci  # harvest: large-v3-turbo
+
+[outro]
+Merci d'avoir regardé cette vidéo  # GitHub

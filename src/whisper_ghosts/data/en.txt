@@ -1,0 +1,36 @@
+# How to read these files: see CONTRIBUTING.md.
+
+[credit]
+Subtitles by the Amara.org community  # AGH, 560 times in noise
+Subtitles by SteamTeamExtra  # AGH
+Transcript Emily Beynon  # AGH
+BF-WATCH TV 2021  # AGH, 345 times in noise
+Closed captioning provided by the Imperial News Network  # AGH
+Closed captioning provided by Muhsen  # AGH
+Transcription by ESO. Translation by *  # AGH
+Transcription by ESO. Translation by  # AGH
+Transcribed by ESO, translated by *  # AGH
+Transcription by CastingWords  # harvest: large-v3-turbo
+Transcribed by https://otter.ai  # GitHub
+
+[outro]
+Thanks for watching  # AGH, 12525 times in noise
+Thank you for watching  # AGH, 3131 times in noise
+We'll be right back  # AGH; harvest: large-v3-turbo
+We'll see you next time  # harvest: large-v3-turbo
+So until next time, bye for now  # AGH
+Hello everyone, welcome to my channel  # AGH
+Please subscribe to my channel  # GitHub
+Like and subscribe  # GitHub
+See you in the next video  # GitHub
+
+[filler]
+Thank you  # AGH, 30054 times in noise; harvest: large-v3-turbo
+So  # AGH, 4614 times in noise; harvest: large-v3-turbo
+So, let's go  # harvest: large-v3-turbo
+You  # AGH, 2713 times in noise
+The  # AGH, 3030 times in noise
+Oh  # AGH, 2220 times in noise
+Okay  # AGH, 1145 times in noise; harvest: large-v3-turbo
+I'm sorry  # AGH, 939 times in noise
+Bye  # AGH, 681 times in noise

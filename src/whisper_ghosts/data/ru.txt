@@ -1,0 +1,16 @@
+[credit]
+Субтитры сделал DimaTorzok  # harvest: large-v3-turbo
+Субтитры делал DimaTorzok  # harvest: large-v3-turbo
+Субтитры создавал DimaTorzok  # harvest: large-v3-turbo
+Добавил субтитры DimaTorzok  # harvest: large-v3-turbo
+Редактор субтитров А.Семкин Корректор А.Егорова  # harvest: large-v3-turbo
+Субтитры подогнал *  # GitHub
+Редактор субтитров А.Синецкая Корректор А.Егорова  # GitHub
+
+[outro]
+Продолжение следует...  # harvest: large-v3-turbo
+Спасибо за просмотр  # GitHub
+Подписывайтесь на канал  # GitHub
+
+[filler]
+Спасибо  # GitHub

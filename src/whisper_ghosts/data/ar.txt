@@ -1,0 +1,5 @@
+[credit]
+ترجمة نانسي قنقر  # harvest: large-v3-turbo; GitHub
+
+[outro]
+اشتركوا في القناة  # harvest: large-v3-turbo; GitHub

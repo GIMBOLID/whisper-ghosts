@@ -1,0 +1,19 @@
+[credit]
+字幕由Amara.org社区提供  # GitHub
+请不吝点赞 订阅 转发 打赏支持明镜与点点栏目  # harvest: large-v3-turbo; GitHub
+明镜需要您的支持 欢迎订阅明镜  # harvest: large-v3-turbo
+# "Subtitle volunteer" and a name, a different one each time.
+中文字幕志愿者 *  # harvest: large-v3-turbo; GitHub
+字幕志愿者 *  # harvest: large-v3-turbo
+詞曲 李宗盛  # harvest: large-v3-turbo
+优优独播剧场——YoYo Television Series Exclusive  # harvest: large-v3-turbo
+優優獨播劇場——YoYo Television Series Exclusive  # GitHub
+優優獨播劇場  # GitHub
+
+[outro]
+谢谢观看  # harvest: large-v3-turbo; GitHub
+感谢观看  # harvest: large-v3-turbo
+
+[filler]
+好  # harvest: large-v3-turbo
+嗯  # harvest: large-v3-turbo

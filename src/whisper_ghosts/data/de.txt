@@ -1,0 +1,16 @@
+[credit]
+Untertitelung des ZDF, 2020  # harvest: large-v3-turbo
+Untertitelung des ZDF für funk, 2017  # harvest: large-v3-turbo
+Untertitel der Amara.org-Community  # GitHub
+Untertitel im Auftrag des ZDF für funk, 2017  # GitHub
+Copyright WDR 2021  # GitHub
+
+[outro]
+# A faith healer's motto; people do quote it, so it needs evidence.
+Vertraue und glaube, es hilft, es heilt die göttliche Kraft  # harvest: large-v3-turbo
+So, jetzt geht's  # harvest: large-v3-turbo
+Vielen Dank fürs Zuschauen  # GitHub
+
+[filler]
+Vielen Dank  # harvest: large-v3-turbo
+Amen  # harvest: large-v3-turbo

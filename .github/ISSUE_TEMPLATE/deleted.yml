@@ -1,0 +1,16 @@
+name: Real words were deleted
+description: whisper-ghosts removed something a person said
+labels: [bug]
+body:
+  - type: textarea
+    id: segment
+    attributes:
+      label: The segment, as JSON if you have it
+      description: Text, start, end, and the probability of the first word matter most.
+    validations:
+      required: true
+  - type: input
+    id: reason
+    attributes:
+      label: The reason whisper-ghosts printed
+      placeholder: model was guessing (first word at 0.21)

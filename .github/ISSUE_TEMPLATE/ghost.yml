@@ -1,0 +1,27 @@
+name: Report a ghost
+description: Whisper wrote something nobody said
+labels: [phrase]
+body:
+  - type: input
+    id: phrase
+    attributes:
+      label: The phrase, exactly as Whisper wrote it
+    validations:
+      required: true
+  - type: input
+    id: language
+    attributes:
+      label: Language setting of the transcription
+      placeholder: sv, or auto
+    validations:
+      required: true
+  - type: input
+    id: model
+    attributes:
+      label: Model and tool
+      placeholder: large-v3, faster-whisper 1.1
+  - type: textarea
+    id: audio
+    attributes:
+      label: What was really on the recording at that moment
+      description: Silence, music, noise... Please do not attach private recordings.

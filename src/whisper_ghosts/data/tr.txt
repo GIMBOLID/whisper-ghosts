@@ -1,0 +1,5 @@
+[credit]
+Altyazı M.K.  # harvest: large-v3-turbo; GitHub
+
+[outro]
+İzlediğiniz için teşekkür ederim  # harvest: large-v3-turbo; GitHub

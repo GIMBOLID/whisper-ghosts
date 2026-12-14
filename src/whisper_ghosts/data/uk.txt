@@ -1,0 +1,9 @@
+[credit]
+Субтитрувальниця Оля Шор  # harvest: large-v3-turbo
+
+[outro]
+Дякую за перегляд  # harvest: large-v3-turbo
+Кінець брифінгу  # harvest: large-v3-turbo
+
+[filler]
+Дякую  # harvest: large-v3-turbo

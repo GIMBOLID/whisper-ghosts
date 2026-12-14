@@ -1,0 +1,13 @@
+[credit]
+Legenda por Sônia Ruberti  # harvest: large-v3-turbo
+Legendas pela comunidade Amara.org  # GitHub
+Legenda Adriana Zanotto  # GitHub
+
+[outro]
+A CIDADE NO BRASIL  # harvest: large-v3-turbo
+Obrigado por assistir  # GitHub
+
+[filler]
+E aí  # harvest: large-v3-turbo
+Tchau, tchau  # harvest: large-v3-turbo
+Obrigado  # harvest: large-v3-turbo

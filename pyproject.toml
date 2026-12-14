@@ -1,0 +1,49 @@
+[build-system]
+requires = ["hatchling>=1.26"]
+build-backend = "hatchling.build"
+
+[project]
+name = "whisper-ghosts"
+dynamic = ["version"]
+description = "Remove the phrases Whisper invents when nobody is talking."
+readme = "README.md"
+requires-python = ">=3.9"
+license = "MIT"
+license-files = ["LICENSE", "THIRD_PARTY.md"]
+keywords = ["whisper", "hallucination", "transcription", "subtitles", "speech-to-text", "srt", "asr"]
+classifiers = [
+    "Development Status :: 3 - Alpha",
+    "Environment :: Console",
+    "Intended Audience :: Developers",
+    "Operating System :: OS Independent",
+    "Programming Language :: Python :: 3",
+    "Topic :: Multimedia :: Sound/Audio :: Speech",
+    "Topic :: Text Processing :: Linguistic",
+    "Typing :: Typed",
+]
+
+[project.urls]
+Homepage = "https://github.com/GIMBOLID/whisper-ghosts"
+Issues = "https://github.com/GIMBOLID/whisper-ghosts/issues"
+
+[project.scripts]
+whisper-ghosts = "whisper_ghosts.cli:main"
+
+[dependency-groups]
+dev = ["pytest>=8", "ruff>=0.8"]
+
+[tool.hatch.version]
+path = "src/whisper_ghosts/__init__.py"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/whisper_ghosts"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+
+[tool.ruff]
+line-length = 120
+target-version = "py39"
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "UP", "B"]
