@@ -103,8 +103,12 @@ def _length(segment: Any) -> float | None:
 # --- evidence ---------------------------------------------------------------
 
 
-def _evidence(segment: Any, run: int, best: bool) -> str | None:
+def _evidence(segment: Any, run: int, best: bool, kind: str, echo: bool) -> str | None:
     """Why we believe nobody said these everyday words here."""
+    # Whisper reads its own previous text: once it has invented "Продолжение следует...", it repeats
+    # it with 0.95-0.99 confidence. Confidence is no alibi for an outro that echoes a removed ghost.
+    if echo and kind == OUTRO:
+        return "repeats the ghost before it"
     first = _first_probability(segment)
     if first is not None:
         if first < HESITANT:
@@ -201,7 +205,9 @@ def _runs(segments: Sequence[Any]) -> list[tuple[int, bool]]:
     return out
 
 
-def _examine(segment: Any, run: int, best: bool, aggressive: bool) -> tuple[str | None, list[tuple]]:
+def _examine(
+    segment: Any, run: int, best: bool, aggressive: bool, echo: bool = False
+) -> tuple[str | None, list[tuple]]:
     """What is left of one segment (``None``: nothing), and notes on what was wrong."""
     text, notes = _text(segment), []
     if _is_empty(text):
@@ -216,7 +222,7 @@ def _examine(segment: Any, run: int, best: bool, aggressive: bool) -> tuple[str 
     pieces = cover([t.text for t in tokenize(text)])
     if pieces:
         kind = FILLER if any(p.kind == FILLER for p in pieces) else OUTRO
-        reason = _evidence(segment, run, best)
+        reason = _evidence(segment, run, best, kind, echo)
         if reason is None and aggressive and kind == OUTRO:
             reason = "video outro (aggressive)"
         if reason is not None:
@@ -243,9 +249,14 @@ def clean(segments: Iterable[Any], *, aggressive: bool = False) -> Result:
     """
     items = list(segments)
     result = Result()
+    keys = [tuple(t.text for t in tokenize(_text(s))) for s in items]
+    removed: set[int] = set()
     for index, (segment, (run, best)) in enumerate(zip(items, _runs(items))):
         original = _text(segment)
-        text, notes = _examine(segment, run, best, aggressive)
+        echo = index > 0 and index - 1 in removed and bool(keys[index]) and keys[index] == keys[index - 1]
+        text, notes = _examine(segment, run, best, aggressive, echo)
+        if text is None:
+            removed.add(index)
         start, end = _get(segment, "start"), _get(segment, "end")
         for kind, reason, kept in notes:
             result.findings.append(Finding(index, original.strip(), kind, reason, start, end, kept))
