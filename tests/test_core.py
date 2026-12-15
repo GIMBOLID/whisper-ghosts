@@ -110,6 +110,21 @@ def test_a_confident_first_word_outweighs_timing_and_repetition():
     assert clean([sure]).segments == [sure]
 
 
+def test_outro_echoing_a_removed_ghost_goes_despite_confidence():
+    # Real calls: the first "Продолжение следует..." is a guess (0.24); the model then repeats
+    # its own text with 0.99. People do not say this on a call twice in a row.
+    guess = [{"word": " Продолжение", "probability": 0.24}]
+    sure = [{"word": " Продолжение", "probability": 0.99}]
+    lines = [seg("Продолжение следует...", 0, 30, words=guess), seg("Продолжение следует...", 30, 49, words=sure)]
+    assert texts(lines) == []
+
+
+def test_an_echo_needs_the_ghost_before_it_removed():
+    sure = [{"word": " Продолжение", "probability": 0.99}]
+    line = seg("Продолжение следует...", 30, 49, words=sure)
+    assert texts([seg("Итак, план такой."), line]) == ["Итак, план такой.", "Продолжение следует..."]
+
+
 def test_stock_phrase_three_times_running_keeps_the_most_credible():
     run = [seg("Thank you.", 0, 12), seg("Thank you.", 12, 13), seg("thank you", 13, 24)]
     assert clean([seg("Hi."), *run]).segments == [seg("Hi."), run[1]]

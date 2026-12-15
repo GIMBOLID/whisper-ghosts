@@ -6,11 +6,17 @@
 Редактор субтитров А.Семкин Корректор А.Егорова  # harvest: large-v3-turbo
 Субтитры подогнал *  # GitHub
 Редактор субтитров А.Синецкая Корректор А.Егорова  # GitHub
+Корректор А.Кулакова  # seen in real calls, large-v3-turbo
+Спасибо за субтитры Алексею Дубровскому  # seen in real calls, large-v3-turbo
+Субтитры Алексею Дубровскому  # seen in real calls, large-v3-turbo
+Добавил DimaTorzok  # seen in real calls, large-v3-turbo
+Дима Торзок  # seen in real calls, large-v3-turbo
 
 [outro]
 Продолжение следует...  # harvest: large-v3-turbo
 Спасибо за просмотр  # GitHub
 Подписывайтесь на канал  # GitHub
+Хорошо, спасибо за просмотр  # seen in real calls, large-v3-turbo
 
 [filler]
 Спасибо  # GitHub

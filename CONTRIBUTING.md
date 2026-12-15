@@ -30,7 +30,8 @@ worse mistake.
 - Two spaces and `#` start the note on where the phrase came from. It is
   required: an issue link, `harvest: <model>`, or a paper. `AGH` is the paper in
   [THIRD_PARTY.md](THIRD_PARTY.md); `GitHub` means a code search found the phrase
-  next to the word "hallucination" in other projects.
+  next to the word "hallucination" in other projects. `seen in real calls` means it
+  was found in real recordings that are not published.
 - Case, punctuation and е/ё do not matter.
 - `*` stands for one to five words (in Chinese or Japanese, characters), for
   credits that carry a changing name.
